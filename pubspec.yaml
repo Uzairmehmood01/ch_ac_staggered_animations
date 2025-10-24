@@ -1,0 +1,26 @@
+name: ch7_ac_staggered_animations
+description: A Flutter project demonstrating staggered balloon animation using AnimationController.
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.20.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/images/balloon.jpg
